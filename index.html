@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - John Carlo Alfante</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Poppins', sans-serif;
+    }
+    body{
+        background:#0f172a;
+        color:white;
+    }
+    nav{
+        display:flex;
+        justify-content:space-between;
+        padding:20px 60px;
+        align-items:center;
+    }
+    nav .logo{
+        font-size:20px;
+        font-weight:600;
+    }
+    nav ul{
+        display:flex;
+        list-style:none;
+        gap:30px;
+    }
+    nav ul li a{
+        text-decoration:none;
+        color:white;
+        background:#2c2f39;
+        padding:6px 14px;
+        border-radius:4px;
+    }
+    .hero{
+        display:flex;
+        padding:60px;
+        align-items:center;
+        justify-content:space-between;
+    }
+    .hero-text h1{
+        font-size:40px;
+        font-weight:700;
+    }
+    .hero-text h2{
+        font-size:22px;
+        margin:10px 0;
+    }
+    .hero-text p{
+        max-width:350px;
+        margin-top:10px;
+        line-height:1.5;
+    }
+    .reflection-btn{
+        margin-top:25px;
+        background:#4f5d75;
+        padding:10px 20px;
+        border-radius:6px;
+        display:inline-block;
+        color:white;
+        text-decoration:none;
+    }
+    .hero img{
+        width:330px;
+        border-radius:50%;
+        box-shadow:0 0 25px #00d4ff;
+    }
+
+    .about{
+        margin-top:70px;
+        display:flex;
+        padding:60px;
+        gap:50px;
+    }
+    .about-text h1{
+        font-size:35px;
+        font-weight:700;
+    }
+    .about-text p{
+        margin-top:15px;
+        max-width:500px;
+        line-height:1.6;
+    }
+
+    .projects{
+        padding:60px;
+        text-align:center;
+    }
+    .projects h1{
+        font-size:35px;
+        margin-bottom:30px;
+    }
+    .project-grid{
+        display:grid;
+        grid-template-columns:repeat(2, 1fr);
+        gap:30px;
+    }
+    .project{
+        background:#2c2f39;
+        padding:20px;
+        border-radius:10px;
+        text-align:left;
+    }
+    .project img{
+        width:100%;
+        border-radius:10px;
+        margin-bottom:10px;
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Portfolio.</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h2>Hello it’s me</h2>
+        <h1>John Carlo Alfante</h1>
+        <h2>And I'm a <span style="color:#00eaff">BSIT STUDENT</span></h2>
+        <p>As a student I am willing to learn everything about information technology.</p>
+
+        <h2><span style="color:#00eaff">HIRE ME!</span></h2>
+    </div>
+
+    <img src="your-image-here.jfif" alt="Your Photo">
+</section>
+
+<section class="about" id="about">
+    <img src="carlo.jpg" width="300" style="border-radius:50%;box-shadow:0 0 25px #00eaff;">
+
+    <div class="about-text">
+        <h1>About <span style="color:#00eaff">Me</span></h1>
+        <p>Hello I’m John Carlo Alfante, a second year BSIT student of ST. JOHN PAUL II COLLEGE OF DAVAO. I really like studying about information technology.</p>
+        <p>Information Technology opens up a wide range of opportunities and equips individuals with skills crucial for managing technology in today's digital world.</p>
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <h1>My <span style="color:#00eaff">Projects</span></h1>
+
+    <div class="project-grid">
+        <div class="project">
+            <img src="project1.jfif" />
+            <p>Last semester our instructor gave us a transportation system project and we successfully made it.</p>
+        </div>
+
+        <div class="project">
+            <img src="project2.jfif" />
+            <p>During our summer class we created a POS system for a skincare product.</p>
+        </div>
+
+        <div class="project">
+            <img src="project3.png" />
+            <p>When we were freshmen, we made a unit converter system.</p>
+        </div>
+
+        <div class="project">
+            <img src="project4.jpg" />
+            <p>Last Summer we made a function diorama.</p>
+        </div>
+    </div>
+</section>
+<section id="contact" style="padding:60px;text-align:center;">
+    <h1 style="font-size:35px;">Contact <span style="color:#00eaff">Me</span></h1>
+    <p style="margin-top:15px;font-size:18px;">Email: <a href="mailto:johncarloalfante5@gmail.com" style="color:#00eaff;">johncarloalfante5@gmail.com</a></p>
+    </section>
+
+</body>
+</html>
